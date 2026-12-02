@@ -13,13 +13,11 @@
 
 Local Lineage is a fully offline family tree and history archive: open source, and simple enough for any family to use for decades. No accounts, no cloud, no internet. Your family stays on your own computer.
 
-Backups are literally a folder called `backups`, made automatically right beside your file, so your family's history survives the app.
+There are two ways to work with your family, and you can use either or both: the app to see and edit your family visually, or the `family.yaml` text file in any text editor, including the one built into the app. They're the same family, so a change made in one shows up in the other.
 
-<!-- Wednesday: remove this comment line and the one under the image to show it
 <p align="center">
   <img src="assets/screenshot-tree.png" alt="The whole family tree" width="100%">
 </p>
--->
 
 ## The Family Book
 
@@ -66,14 +64,12 @@ The **inner circle** is its own screen. Click anyone and they sit in the middle 
 
 At the same time, their **Personal Info Panel** slides in beside it, with their story and custom sections. Below them, everyone in the family connected to that person shows up, each under their own heading: parents, siblings, children, grandparents, aunts and uncles, cousins and more, all worked out from the family links.
 
-<!-- Wednesday: remove this comment line and the one at the end of the table
 | | |
 |---|---|
 | <img src="assets/screenshot-person.png" alt="A person and their close family"> | <img src="assets/screenshot-panel.png" alt="A person's story and family"> |
 | The **inner circle** | The **Personal Info Panel** |
 | <img src="assets/screenshot-editor.png" alt="Adding and editing people"> | <img src="assets/screenshot-text.png" alt="The family file"> |
 | Adding and editing people | The family file itself |
--->
 
 ## Every Relationship Counts
 

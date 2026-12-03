@@ -11,12 +11,14 @@
 
 ---
 
-Local Lineage is a fully offline family tree and history archive: open source, and simple enough for any family to use for decades. No accounts, no cloud, no internet. Your family stays on your own computer.
+Local Lineage is a fully offline family tree and history archive: open source, and simple enough for any family to use for generations. No accounts, no cloud, no internet. Your family stays on your own computer.
 
 There are two ways to work with your family, and you can use either or both: the app to see and edit your family visually, or the `family.yaml` text file in any text editor, including the one built into the app. They're the same family, so a change made in one shows up in the other.
 
+This is a tool for Humans. 
+
 <p align="center">
-  <img src="assets/screenshot-tree.png" alt="The whole family tree" width="100%">
+  <img src="assets/tree.gif" alt="Moving around the tree" width="100%">
 </p>
 
 ## The Family Book
@@ -26,8 +28,10 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
 ```yaml
   - id: P0007
     name: Eddard Stark
+    also_known_as: [Ned]
+    gender: Male
     born:
-      date: "263 AC"
+      date: "263"
       place: Winterfell
     family:
       parents:
@@ -35,12 +39,20 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
         - { id: P0002, relationship: biological } # Lyarra Stark
     # Siblings: Brandon Stark, Lyanna Stark, Benjen Stark
     # Partners: Catelyn Tully
-    # Children: Jon Snow, Robb Stark, Sansa Stark, Arya Stark, Bran Stark,
-    #           Rickon Stark, Theon Greyjoy
+    # Children: Theon Greyjoy, Jon Snow, Robb Stark, Sansa Stark, Arya Stark,
+    #           Bran Stark, Rickon Stark
     # ────────────────────────────────────────────────────────────────────────
 ```
 
 This book plugs into the Local Lineage app, which reads it and turns it into the visual tree and the **inner circle** for every person. The text is the family's record; the app is how you see it.
+
+<p align="center">
+  <img src="assets/screenshot-tree.png" alt="The whole family tree" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-text.png" alt="The family file in the built-in text editor" width="100%">
+</p>
 
 ## The Keeper
 
@@ -62,14 +74,19 @@ That's what the **inner circle** is for. Everything is still there to see exactl
 
 The **inner circle** is its own screen. Click anyone and they sit in the middle of their close family: parents on top, partners on the left, siblings on the right, children below, everyone in order of birth.
 
+<p align="center">
+  <img src="assets/screenshot-circle.png" alt="The inner circle" width="100%">
+</p>
+
 At the same time, their **Personal Info Panel** slides in beside it, with their story and custom sections. Below them, everyone in the family connected to that person shows up, each under their own heading: parents, siblings, children, grandparents, aunts and uncles, cousins and more, all worked out from the family links.
 
-| | |
-|---|---|
-| <img src="assets/screenshot-person.png" alt="A person and their close family"> | <img src="assets/screenshot-panel.png" alt="A person's story and family"> |
-| The **inner circle** | The **Personal Info Panel** |
-| <img src="assets/screenshot-editor.png" alt="Adding and editing people"> | <img src="assets/screenshot-text.png" alt="The family file"> |
-| Adding and editing people | The family file itself |
+<p align="center">
+  <img src="assets/screenshot-panel.png" alt="The Personal Info Panel" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-full.png" alt="Eddard Stark with the minimap" width="100%">
+</p>
 
 ## Every Relationship Counts
 
@@ -90,35 +107,39 @@ Distant descendants work the same way, in their own section below the main tree.
 
 Every person comes with two sections: their **Story**, and **Notes** for remarks about their record, like "birth year is a guess".
 
-On top of those, you can add as many sections as you want, each with your own title and text, for any info you want to keep: pronouns, favourite song, education, places they've travelled. They show in whatever order you put them.
+On top of those, you can add as many sections as you want, each with your own title and text, for any info you want to keep: pronouns, favourite song, education, faith, places they've travelled. They show in whatever order you put them.
 
-<!-- Thursday: remove this comment line and the one under the image
 <p align="center">
-  <img src="assets/tree.gif" alt="Moving around the tree" width="100%">
+  <img src="assets/screenshot-editor.png" alt="Editing a person" width="100%">
 </p>
--->
 
 ## Themes
 
 - **Bloodlines:** a light grey background, white circles and red lines.
 - **Sub Zero:** a black background, blue circles and purple lines.
 - **Ecology:** a very light beige background, green circles and brown lines, like a real tree.
-- **Basic:** a black background, with everything drawn in white.
+- **Back In Black:** a black background, with everything drawn in white.
 
-<!-- Thursday: remove this comment line and the one under the image
-<p align="center">
-  <img src="assets/themes.png" alt="The four colour themes" width="100%">
-</p>
--->
+<table>
+  <tr>
+    <td align="center"><b>Bloodlines</b><br><img src="assets/theme-bloodlines.png" alt="Bloodlines theme" width="100%"></td>
+    <td align="center"><b>Sub Zero</b><br><img src="assets/theme-subzero.png" alt="Sub Zero theme" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ecology</b><br><img src="assets/theme-ecology.png" alt="Ecology theme" width="100%"></td>
+    <td align="center"><b>Back In Black</b><br><img src="assets/theme-backinblack.png" alt="Back In Black theme" width="100%"></td>
+  </tr>
+</table>
 
 ## Roadmap
 
 - [ ] Version 1.0 Release on 12/16/26: Mac, Windows and Linux downloads
 - [ ] Photos: each person can have multiple photos, kept separately alongside the file, something a keeper can maintain themselves
-- [ ] Family mosaic: a design your family makes, typed once at the top of the file, that becomes the divider for each person's section. Like the decorated borders and margins in old manuscripts and holy books, it's your family's own digital mosaic and crest
+- [ ] Family mosaic: a design your family makes, typed once at the top of the file, that becomes the divider for each person's section. Like the decorated borders and margins in old manuscripts and religious books, it's your family's own digital mosaic and crest
+- [ ] Adding trees for left and right side, for pets, etc. 
 - [ ] Stats: data about the family
 - [ ] Timeline: see the births of people in order
 
 ## Open Source
 
-Streamlined, rigid, open-source code, so families can keep using it for decades. MIT licence, see [LICENSE](LICENSE).
+Streamlined, rigid, open-source code, so families can keep using it for generations. MIT license, see [LICENSE](LICENSE).

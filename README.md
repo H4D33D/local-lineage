@@ -15,11 +15,11 @@ Local Lineage is a fully offline family tree and history archive: open source, a
 
 There are two ways to work with your family, and you can use either or both: the app to see and edit your family visually, or the `family.yaml` text file in any text editor, including the one built into the app. They're the same family, so a change made in one shows up in the other.
 
-This is a tool for Humans. 
-
 <p align="center">
   <img src="assets/tree.gif" alt="Moving around the tree" width="100%">
 </p>
+
+This is a tool for Humans. 
 
 ## The Family Book
 
@@ -29,7 +29,6 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
   - id: P0007
     name: Eddard Stark
     also_known_as: [Ned]
-    gender: Male
     born:
       date: "263"
       place: Winterfell
@@ -47,10 +46,6 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
 This book plugs into the Local Lineage app, which reads it and turns it into the visual tree and the **inner circle** for every person. The text is the family's record; the app is how you see it.
 
 <p align="center">
-  <img src="assets/screenshot-tree.png" alt="The whole family tree" width="100%">
-</p>
-
-<p align="center">
   <img src="assets/screenshot-text.png" alt="The family file in the built-in text editor" width="100%">
 </p>
 
@@ -63,6 +58,10 @@ The app opens on the keeper, with a small dot in their circle, but they get no s
 ## A Tree Built For Readability
 
 Readability is the most important thing. The main tree is drawn for readability and clarity first, not to be exact about ages or where each sibling stands. It's a family tree, let it be.
+
+<p align="center">
+  <img src="assets/screenshot-tree.png" alt="The whole family tree" width="100%">
+</p>
 
 That's what the **inner circle** is for. Everything is still there to see exactly, so the tree itself can stay easy to read.
 
@@ -84,6 +83,8 @@ At the same time, their **Personal Info Panel** slides in beside it, with their 
   <img src="assets/screenshot-panel.png" alt="The Personal Info Panel" width="100%">
 </p>
 
+The **minimap** in the corner shows where you are in regards to the entire tree, so you never get lost, and you can click it to jump anywhere.
+
 <p align="center">
   <img src="assets/screenshot-full.png" alt="Eddard Stark with the minimap" width="100%">
 </p>
@@ -103,11 +104,11 @@ Has someone in your family sworn you're related to royalty, or that Napoleon is 
 
 Distant descendants work the same way, in their own section below the main tree.
 
-## Everyone's Story
+## Custom Sections
 
 Every person comes with two sections: their **Story**, and **Notes** for remarks about their record, like "birth year is a guess".
 
-On top of those, you can add as many sections as you want, each with your own title and text, for any info you want to keep: pronouns, favourite song, education, faith, places they've travelled. They show in whatever order you put them.
+On top of those, you can add as many sections as you want, each with your own title and text, for any info you want to keep: gender, favourite song, education, faith, places they've travelled. They show in whatever order you put them.
 
 <p align="center">
   <img src="assets/screenshot-editor.png" alt="Editing a person" width="100%">
@@ -122,7 +123,7 @@ On top of those, you can add as many sections as you want, each with your own ti
 
 <table>
   <tr>
-    <td align="center"><b>Bloodlines</b><br><img src="assets/theme-bloodlines.png" alt="Bloodlines theme" width="100%"></td>
+    <td align="center"><b>Bloodlines</b><br><img src="assets/screenshot-tree.png" alt="Bloodlines theme" width="100%"></td>
     <td align="center"><b>Sub Zero</b><br><img src="assets/theme-subzero.png" alt="Sub Zero theme" width="100%"></td>
   </tr>
   <tr>
@@ -139,6 +140,7 @@ On top of those, you can add as many sections as you want, each with your own ti
 - [ ] Adding trees for left and right side, for pets, etc. 
 - [ ] Stats: data about the family
 - [ ] Timeline: see the births of people in order
+- [ ] Goals: Readable Targaryen Family Tree
 
 ## Open Source
 

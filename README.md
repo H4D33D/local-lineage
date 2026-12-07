@@ -134,7 +134,7 @@ On top of those, you can add as many sections as you want, each with your own ti
 
 ## Roadmap
 
-- [ ] Version 1.0 Release on 12/16/26: Mac, Windows and Linux downloads
+- [ ] Version 1.0 Release on 12/18/26: Mac, Windows and Linux downloads
 - [ ] Photos: each person can have multiple photos, kept separately alongside the file, something a keeper can maintain themselves
 - [ ] Family mosaic: a design your family makes, typed once at the top of the file, that becomes the divider for each person's section. Like the decorated borders and margins in old manuscripts and religious books, it's your family's own digital mosaic and crest
 - [ ] Adding trees for left and right side, for pets, etc. 

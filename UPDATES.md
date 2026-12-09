@@ -1,0 +1,9 @@
+# Updates
+
+## Dec 9, 2026
+
+The keeper role can now be passed down: the family file keeps a list of everyone who has kept the archive, oldest first, and only the current keeper carries the mark, while earlier keepers are remembered as past keepers. Adoption now follows positive adoption language: an adopted child is simply a child and adoptive parents are simply parents, and the birth side is named only when both are recorded. The keeper's badge takes each theme's own color, photos open to fill the whole window, and when photos are shown on the tree the keeper's mark becomes a ring so it never sits on their face. Local Lineage now has its final name and is built for Mac, Windows and Linux. I also weighed adding markdown to custom sections and decided against it for v1: plain writing keeps the family book readable, and formatting can come later if it's ever needed.
+
+## Dec 8, 2026
+
+Today I worked through a few dilemmas. I considered dedicated Education and Work sections so stats could be added later, but dropped them, since stats have no real use in a family book and they made the file harder to read. I also dropped the fixed section formats (lists, timelines, quotes) and went back to plain sections. But I wanted people to have more than just the two-line format of a title with writing under it, so I added a one-line option for short answers like "Gender: Male". For the order of people, I weighed alphabetical against birth order and went with birth order, since it's a family book, with anyone missing a birth date listed alphabetically at the end. For photos, I chose a folder per person, named with their name and id so each folder is unique.

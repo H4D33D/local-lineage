@@ -142,6 +142,11 @@ On top of those, you can add as many sections as you want, each with your own ti
 - [ ] Timeline: see the births of people in order
 - [ ] Goals: Readable Targaryen Family Tree
 
+## Updates
+
+12/8/26:
+Today I worked through a few dilemmas. I considered dedicated Education and Work sections so stats could be added later, but dropped them, since stats have no real use in a family book and they made the file harder to read. I also dropped the fixed section formats (lists, timelines, quotes) and went back to plain sections. But I wanted people to have more than just the two-line format of a title with writing under it, so I added a one-line option for short answers like "Gender: Male". For the order of people, I weighed alphabetical against birth order and went with birth order, since it's a family book, with anyone missing a birth date listed alphabetically at the end. For photos, I chose a folder per person, named with their name and id so each folder is unique.
+
 ## Open Source
 
 Streamlined, rigid, open-source code, so families can keep using it for generations. MIT license, see [LICENSE](LICENSE).

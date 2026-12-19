@@ -54,10 +54,6 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
       resting_place: Istanbul
     gender: Male
     home: Istanbul
-    family:
-      parents:
-        - { id: P0020, relationship: biological } # Selim I
-        - { id: P0021, relationship: biological } # Hafsa Sultan
     story: |
       Ruled for 46 years, longer than any other sultan, leading the
       Ottoman Empire to a golden age of territorial expansion, legal
@@ -75,9 +71,13 @@ The YAML text file (`family.yaml`) is the most important part. Your whole family
       - Title: Sultan
       - Known for: Law, poetry and architecture
       - Portrait: Venetian, around 1530 (Kunsthistorisches Museum, Vienna)
-    # Siblings: Beyhan Sultan, Fatma Sultan, Hatice Sultan, Şah Sultan
-    # Partners: Mahidevran, Hürrem Sultan
-    # Children: Mustafa, Mehmed, Mihrimah Sultan, Selim II, Bayezid, Cihangir
+    family:
+      parents:
+        - { id: P0020, relationship: biological } # Selim I
+        - { id: P0021, relationship: biological } # Hafsa Sultan
+        # Siblings: Beyhan Sultan, Fatma Sultan, Hatice Sultan, Şah Sultan
+        # Partners: Mahidevran, Hürrem Sultan
+        # Children: Mustafa, Mehmed, Mihrimah Sultan, Selim II, Bayezid, Cihangir
 # ────────────────────────────────────────────────────────────────────────
 ```
 

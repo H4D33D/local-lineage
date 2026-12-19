@@ -226,7 +226,7 @@ The app is as gender neutral as possible, and no relationship is made lesser tha
 - Half-siblings are siblings. They're drawn with the same solid line as any sibling, never a dotted one, and listed with everyone else, with "half" beside their name.
 - Adoption uses positive language: an adopted child is simply a child, and adoptive parents are simply parents. The birth side is only named when both are recorded.
 - Guardians are drawn with the same solid line as any parent, never a dotted one.
-- Gender identity is something each person enters in their own words, in its own text box, to celebrate it, never a label the app puts on them. Pronouns and sexuality can be shared as one-line custom sections, only if the person chooses to.
+- Gender identity is something each person enters in their own words, in its own text box, to celebrate it, never a label the app puts on them.
 
 ## Distant Relatives
 

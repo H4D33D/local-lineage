@@ -1,5 +1,9 @@
 # Updates
 
+## Dec 18, 2026
+
+Today I released the first version of Local Lineage. I am beyond excited with what I was able to accomplish, learn, and finally build. It was a journey, one of many decisions and dilemmas. Although it's far from complete, this is the first step to truly having something families can use, and keep for generations. Now, onto listening to feedback and constantly improving!
+
 ## Dec 15, 2026
 
 Today, I finally chose the sample family! I wanted something that resonated with me more, and after some consideration, and confusion as to why I didn't choose them earlier, I have selected my favorite section of the historic Ottoman family, from Mehmed I down to the children of Suleiman the Magnificent, with every sultan as a keeper in order and Suleiman as the current one. Every person has their real story, the drama and everything, and I added poems some of them actually wrote as custom sections, in the original Ottoman Turkish with an English translation. I went through every portrait and only kept paintings that are actually of that person and from their era or close to it, and gave each person a section with the painting's artist and where it's from. I later realized you can walk from Mehmed I to Selim II and watch the portraits get better as the generations go on. In the app, I made the photo in the Profile Panel as big as the panel allows, since some of the portraits were difficult to see, even on the Profile Panel, and the circles on the tree and inner circle have to stay small to keep it clean. In the end, the sample turned into a history lesson: a complex yet simple tree, with European styled portraits. Everything seems to be falling into place. How Fun!

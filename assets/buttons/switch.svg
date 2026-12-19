@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="60" viewBox="0 0 50 30">
+  <!-- The tree / book switch from the top bar, sliding back and forth -->
+  <rect x="0" y="0" width="50" height="30" rx="15" fill="#C7C8CA"/>
+  <rect x="1.75" y="1.75" width="46.5" height="26.5" rx="13.25" fill="#C7C8CA" stroke="#16181d" stroke-width="1.5">
+    <animate attributeName="fill" values="#C7C8CA;#C7C8CA;#16181d;#16181d;#C7C8CA" keyTimes="0;0.4;0.5;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="15" cy="15" r="8.5" fill="#16181d">
+    <animate attributeName="cx" values="15;15;35;35;15" keyTimes="0;0.4;0.5;0.9;1" dur="4s" repeatCount="indefinite"
+      calcMode="spline" keySplines="0 0 1 1;0.4 0 0.2 1;0 0 1 1;0.4 0 0.2 1"/>
+    <animate attributeName="fill" values="#16181d;#16181d;#C7C8CA;#C7C8CA;#16181d" keyTimes="0;0.4;0.5;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </circle></svg>

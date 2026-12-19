@@ -23,16 +23,6 @@ At its heart is a book: one plain text file holding your whole family, readable 
   <img src="assets/screenshots/tree.gif" alt="Moving around the tree" width="100%">
 </p>
 
-## A Tool For Humans
-
-I've always wanted to make a family tree, but I never felt comfortable putting photos of my family, or any of my family's information, on some company's server. I wanted somewhere to keep it that was truly ours. Family is complicated, and the people you surround yourself with are what matter, so a family's history should belong to that family alone: their data, accessible only to them.
-
-I approached this from a social informatics perspective, designing around the people who use it, not just the code. There's no server, no outside party, nothing to breach. If I ever decide to step back from the project, no family should lose access to their own history, so everything stays local, something people own and keep on their own.
-
-The family file has to be human readable, not just for the keeper but for anyone in the family, so skills are never a barrier. Not just readable in a code sense, but written almost like the family's own record, so anyone can open it and understand it.
-
-How a family is shown matters too. Step-parents, guardians, children from other marriages and adopted children are all family, and no one is labeled "husband 1" or "husband 2". No one should be seen as less because of how they appear on a tree, and no one should ever be presented as property. Just because we hide someone doesn't mean they don't exist.
-
 This is a tool for Humans.
 
 ## Download & Install

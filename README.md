@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>A private, local family tree & history archive.</b><br><br>
-  <img height="24" src="https://img.shields.io/badge/macOS-gray?style=flat&logo=apple&logoColor=white" alt="macOS">
-  <img height="24" src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIyIiB5PSIxMi41IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPC9zdmc%2B" alt="Windows">
-  <img height="24" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux"><br>
-  <img height="24" src="https://img.shields.io/github/v/release/H4D33D/local-lineage?style=flat&label=release" alt="Latest release">
-  <img height="24" src="https://img.shields.io/github/downloads/H4D33D/local-lineage/total?style=flat&label=downloads" alt="Downloads">
+  <img height="25" src="https://img.shields.io/badge/macOS-gray?style=flat&logo=apple&logoColor=white" alt="macOS">
+  <img height="25" src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIyIiB5PSIxMi41IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjEyLjUiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPC9zdmc%2B" alt="Windows">
+  <img height="25" src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
+  <img height="25" src="https://img.shields.io/github/v/release/H4D33D/local-lineage?style=flat&label=release" alt="Latest release">
+  <img height="25" src="https://img.shields.io/github/downloads/H4D33D/local-lineage/total?style=flat&label=downloads&color=1B5E20" alt="Downloads">
 </p>
 
 ---
